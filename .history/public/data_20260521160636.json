@@ -1,0 +1,140 @@
+{
+  "company": {
+    "name": "الغدير",
+    "nameEn": "Al-Gadeer",
+    "tagline": "جودة لا تُضاهى في كل منتجاتنا",
+    "description": "شركة الغدير للمواد الغذائية رائدة في صناعة وتوزيع المخللات والمنتجات الغذائية عالية الجودة. نُقدّم لكم أشهى المنتجات المُعدّة وفق أعلى معايير الجودة والنظافة، بنكهات أصيلة تُرضي جميع الأذواق.",
+    "phone": "+966 55 000 0000",
+    "email": "info@algadeer.com",
+    "address": "عمان ، مسقط - الخوض 6",
+    "googleMapsLink": "https://maps.google.com/?q=Riyadh,Saudi+Arabia",
+    "socialMedia": {
+      "facebook": "https://facebook.com",
+      "instagram": "https://instagram.com",
+      "twitter": "https://twitter.com",
+      "whatsapp": "https://wa.me/966550000000"
+    }
+  },
+  "products": [
+    {
+      "id": 1,
+      "name": "مخلل الخيار",
+      "category": "مخلل",
+      "subCategory": "مصري",
+      "description": "مخلل خيار مصري أصيل بنكهة حامضية منعشة مُعدّ بأجود المكونات الطبيعية.",
+      "sizes": ["250 جرام", "500 جرام", "1 كيلو", "5 كيلو"],
+      "image": "https://images.unsplash.com/photo-1604909052743-94e838986d24?w=400&h=300&fit=crop&auto=format",
+      "badge": "الأكثر مبيعاً"
+    },
+    {
+      "id": 2,
+      "name": "مخلل الزيتون الأخضر",
+      "category": "مخلل",
+      "subCategory": "سوري",
+      "description": "زيتون أخضر سوري فاخر مُنقّع بالأعشاب والبهارات الطبيعية.",
+      "sizes": ["500 جرام", "1 كيلو", "3 كيلو"],
+      "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=400&h=300&fit=crop&auto=format",
+      "badge": "جديد"
+    },
+    {
+      "id": 3,
+      "name": "مخلل الفلفل الحار",
+      "category": "مخلل",
+      "subCategory": "لبناني",
+      "description": "فلفل حار لبناني أحمر وأصفر بنكهة لاذعة مميزة تشتهي بها الألسنة.",
+      "sizes": ["250 جرام", "500 جرام", "1 كيلو"],
+      "image": "https://images.unsplash.com/photo-1563565375-f3fdfdbefa83?w=400&h=300&fit=crop&auto=format",
+      "badge": ""
+    },
+    {
+      "id": 4,
+      "name": "مخلل الليمون",
+      "category": "مخلل",
+      "subCategory": "مغربي",
+      "description": "ليمون مخلل مغربي بالملح والزيت الزيتون بطريقة تقليدية أصيلة.",
+      "sizes": ["500 جرام", "1 كيلو"],
+      "image": "https://images.unsplash.com/photo-1582979512210-99b6a53386f9?w=400&h=300&fit=crop&auto=format",
+      "badge": ""
+    },
+    {
+      "id": 5,
+      "name": "مخلل الملفوف",
+      "category": "مخلل",
+      "subCategory": "سوري",
+      "description": "ملفوف مخلل سوري طازج بالحجم المثالي لإضفاء طعم مميز على وجباتك.",
+      "sizes": ["1 كيلو", "3 كيلو", "5 كيلو"],
+      "image": "https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=400&h=300&fit=crop&auto=format",
+      "badge": ""
+    },
+    {
+      "id": 6,
+      "name": "مخلل الجزر",
+      "category": "مخلل",
+      "subCategory": "مصري",
+      "description": "جزر مخلل مصري مقطّع بشكل جذاب بنكهة تقليدية رائعة.",
+      "sizes": ["250 جرام", "500 جرام", "1 كيلو"],
+      "image": "https://images.unsplash.com/photo-1447175008436-054170c2e979?w=400&h=300&fit=crop&auto=format",
+      "badge": ""
+    },
+    {
+      "id": 7,
+      "name": "زيت الزيتون البكر",
+      "category": "زيوت",
+      "subCategory": "فلسطيني",
+      "description": "زيت زيتون بكر ممتاز مُعصور على البارد من أجود أصناف الزيتون الفلسطيني.",
+      "sizes": ["500 مل", "1 لتر", "3 لتر", "5 لتر"],
+      "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=400&h=300&fit=crop&auto=format",
+      "badge": "فاخر"
+    },
+    {
+      "id": 8,
+      "name": "زيت بذور العنب",
+      "category": "زيوت",
+      "subCategory": "إيطالي",
+      "description": "زيت بذور العنب الإيطالي الفاخر المستخرج طبيعياً، مثالي للطهي والسلطات.",
+      "sizes": ["500 مل", "1 لتر"],
+      "image": "https://images.unsplash.com/photo-1556909211-36987daf7b4d?w=400&h=300&fit=crop&auto=format",
+      "badge": ""
+    },
+    {
+      "id": 9,
+      "name": "طحينة",
+      "category": "معلبات",
+      "subCategory": "سوري",
+      "description": "طحينة سورية فاخرة 100% سمسم طبيعي بنكهة غنية وقوام كريمي مثالي.",
+      "sizes": ["250 جرام", "500 جرام", "1 كيلو"],
+      "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=400&h=300&fit=crop&auto=format",
+      "badge": "الأكثر مبيعاً"
+    },
+    {
+      "id": 10,
+      "name": "معجون الطماطم",
+      "category": "معلبات",
+      "subCategory": "مصري",
+      "description": "معجون طماطم مصري مركّز بنسبة 28-30% من أجود أصناف الطماطم الطازجة.",
+      "sizes": ["400 جرام", "800 جرام", "3 كيلو"],
+      "image": "https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=400&h=300&fit=crop&auto=format",
+      "badge": ""
+    },
+    {
+      "id": 11,
+      "name": "حمص بالطحينة",
+      "category": "معلبات",
+      "subCategory": "لبناني",
+      "description": "حمص بالطحينة اللبناني الأصيل مُعدّ يدوياً بأحسن المكونات الطبيعية.",
+      "sizes": ["250 جرام", "500 جرام"],
+      "image": "https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=400&h=300&fit=crop&auto=format",
+      "badge": "جديد"
+    },
+    {
+      "id": 12,
+      "name": "مربى التين",
+      "category": "مربيات",
+      "subCategory": "مغربي",
+      "description": "مربى تين مغربية طبيعية بدون مواد حافظة، حلاوة تقليدية رائعة.",
+      "sizes": ["250 جرام", "500 جرام"],
+      "image": "https://images.unsplash.com/photo-1534483509719-3feaee7c30da?w=400&h=300&fit=crop&auto=format",
+      "badge": ""
+    }
+  ]
+}
